@@ -2,8 +2,8 @@
 // Dados pessoais nunca passam por aqui: pedidos ao Supabase (outro endereço) seguem direto, sem cache.
 // O endereço é dividido com outro app: só mexemos em caches com o prefixo "meu-ritmo-".
 const PREFIXO = "meu-ritmo-";
-const CACHE = PREFIXO + "0.2.0-beta-202612282145";
-const ARQUIVOS = ["assets/index-BwXkTWvM.js","assets/index-D4nmszbW.css","favicon.svg","icones/apple-touch-icon.png","icones/icone-192.png","icones/icone-512.png","icones/icone-maskable-512.png","manifest.webmanifest"]; // caminhos relativos ao escopo, ex.: "assets/index-xxx.js"
+const CACHE = PREFIXO + "0.2.0-beta-202612282156";
+const ARQUIVOS = ["assets/index-BgHylXC3.js","assets/index-D4nmszbW.css","favicon.svg","icones/apple-touch-icon.png","icones/icone-192.png","icones/icone-512.png","icones/icone-maskable-512.png","manifest.webmanifest"]; // caminhos relativos ao escopo, ex.: "assets/index-xxx.js"
 
 const escopo = new URL(self.registration.scope);
 const LISTA = new Set(ARQUIVOS.map((a) => new URL(a, escopo).pathname));

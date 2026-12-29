@@ -10,11 +10,21 @@
     <title>Meu Ritmo</title>
     <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <script>
+      // tema escolhido no Perfil, aplicado antes de pintar (ver src/features/tema/tema.ts)
+      try {
+        var t = localStorage.getItem("meu-ritmo-tema");
+        if (t === "claro" || t === "escuro") {
+          document.documentElement.dataset.tema = t;
+          document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.content = t === "escuro" ? "#000000" : "#f5f5f7"; });
+        }
+      } catch (e) {}
+    </script>
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Meu Ritmo" />
-    <script type="module" crossorigin src="/meu-ritmo/assets/index-BgHylXC3.js"></script>
-    <link rel="stylesheet" crossorigin href="/meu-ritmo/assets/index-D4nmszbW.css">
+    <script type="module" crossorigin src="/meu-ritmo/assets/index-DcgNxfKX.js"></script>
+    <link rel="stylesheet" crossorigin href="/meu-ritmo/assets/index-BnybQyM0.css">
   </head>
   <body>
     <div id="root"></div>
